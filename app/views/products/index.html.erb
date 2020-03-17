@@ -1,5 +1,29 @@
 <section class="text-center">
-  <h3>Produtos no Estoque</h3>
+  <h3>
+    <%= image_tag '/limited-stock.png', alt: 'limited stock image' %> 
+    Produtos no Estoque 
+    <%= image_tag '/warehouse.png', alt: 'limited stock image' %>    
+  </h3> 
+
+  <hr />
+    Aqui ficam cadastrados os produtos armazenados no estoque!
+  <hr />
+
+  <%= search_form_for @q do |f| %>
+    <section class="row">
+      <section class="col-md-6 form-group">
+        <%= f.label :nome %>
+        <%= f.collection_select(:id_eq, Product.all, :id, :name, {include_blank: 'Selecione'}, {class: 'form-control'}) %>
+      </section>
+
+      <section class="col-md-6 form-group">
+        <%= f.label :categoria %>
+        <%= f.collection_select(:category_id_eq, Category.all, :id, :name, {include_blank: 'Selecione'}, {class: 'form-control'}) %>
+      </section>
+    </section>
+
+    <%= f.submit 'Procurar', class: 'btn btn-dark' %>
+  <% end %>
 
   <hr />
 
