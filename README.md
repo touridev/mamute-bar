@@ -1,5 +1,5 @@
 
-![Logo of the project](https://github.com/Lucasdfg07/MamuteBar/blob/master/app/assets/images/mamute.jpg)
+![Logo of the project](https://github.com/touridev/mamute-bar/blob/master/app/assets/images/mamute.jpg)
 
 
 ## Mamute Bar
@@ -54,33 +54,33 @@ Here are the technologies used in this project.
 
 ### 1 - Log into the app and register your categories.
 
-![Products image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img9.png)
+![Products image](https://github.com/touridev/mamute-bar/blob/master/public/img9.png)
 
-![Products image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img10.png)
+![Products image](https://github.com/touridev/mamute-bar/blob/master/public/img10.png)
 
 ### 2 - Register your stocked products and your periodic pucharses at the market.
 
-![Products image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img5.png)
+![Products image](https://github.com/touridev/mamute-bar/blob/master/public/img5.png)
 
-![Pucharse image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img3.png)
+![Pucharse image](https://github.com/touridev/mamute-bar/blob/master/public/img3.png)
 
 ### 3 - Register your requests at your bar.
 
-![Requests image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img2.png)
+![Requests image](https://github.com/touridev/mamute-bar/blob/master/public/img2.png)
 
 ### 4 - See your table's requests at the sale's view.
 
-![Sales first image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img1.png)
+![Sales first image](https://github.com/touridev/mamute-bar/blob/master/public/img1.png)
 
-![Sales second image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img6.png)
+![Sales second image](https://github.com/touridev/mamute-bar/blob/master/public/img6.png)
 
 ### 5 - Choose if the payment will be on money or on cash.
 
 ### 6 - That's it. Close the bill and click into the graph button to see your results into the graph.
 
-![Path image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img8.png)
+![Path image](https://github.com/touridev/mamute-bar/blob/master/public/img8.png)
 
-![Path image](https://github.com/Lucasdfg07/MamuteBar/blob/master/public/img7.png)
+![Path image](https://github.com/touridev/mamute-bar/blob/master/public/img7.png)
 
 
 
@@ -96,19 +96,15 @@ The main features of the application are:
 
 
 ## Links
-  - Repository: https://github.com/Lucasdfg07/MamuteBar
+  - Repository: https://github.com/touridev/mamute-bar
     - In case of sensitive bugs like security vulnerabilities, please contact
-      Lucassiqueiraferandes07@gmail.com directly instead of using issue tracker. We value your effort
+      ftorjob@gmail.com directly instead of using issue tracker. We value your effort
       to improve the security and privacy of this project!
 
   ## Versioning
 
   1.0.0.0
 
-
-  ## Authors
-
-  * **Lucas Siqueira Fernandes** 
 
   Please follow github and join us!
   Thanks to visiting me and good coding!
